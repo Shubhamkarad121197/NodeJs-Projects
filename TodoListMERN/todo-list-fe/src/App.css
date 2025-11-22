@@ -1,0 +1,22 @@
+
+body{
+  display:flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+
+}
+.todoContainer{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.todoCard{
+  background: #000;
+  width: 500px;
+  color:#fff;
+  display: flex;
+  justify-content: space-between;
+  padding:10px;
+  margin: 5px;
+}
